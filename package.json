@@ -1,0 +1,7 @@
+{
+  "name": "live-ecommerce-kit",
+  "version": "0.1.0",
+  "description": "直播电商数字化运营工具箱",
+  "author": "向阳同志",
+  "tools": ["bash", "exec", "write", "edit"]
+}
